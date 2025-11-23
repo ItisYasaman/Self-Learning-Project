@@ -1,0 +1,14 @@
+{
+    "name": "yas",
+    "version": "1.0.0",
+    "main": "script.js",
+    "scripts": {
+        "start": "lite-server --no-compile --config=server.json"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "lite-server": "^2.6.1"
+    }
+}
